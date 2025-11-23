@@ -1,0 +1,72 @@
+.container{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.header, .footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    
+}
+.content{
+    background-color: rgb(213, 213, 213);
+    flex: 1;
+    padding: 10px 0px 10px 10px;
+}
+
+.bar{
+    background-color: rgb(164, 164, 164);
+    flex: 1;
+    padding: 10px 0px 10px 10px;
+}
+
+
+/* MEDIUM SCREEN (600px–900px) */
+@media(min-width: 600px) and (max-width: 900px) {
+    .header, .footer {
+        padding: 20px;
+    }
+
+    .main {
+        flex-direction: row;
+    }
+
+    .content {
+        flex: 1;
+    }
+
+    .bar {
+        flex: 1;
+    }
+}
+
+
+/* LARGE SCREEN (900px and up) */
+@media(min-width: 900px) {
+    .header, .footer {
+        padding: 30px;
+        font-size: 1.3rem;
+    }
+
+    .main {
+        flex-direction: row;
+        padding: 20px;
+    }
+
+    .content {
+        flex: 3;
+    }
+
+    .bar {
+        flex: 1;
+    }
+}
+
